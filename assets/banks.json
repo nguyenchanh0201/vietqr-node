@@ -1,6 +1,6 @@
 {
   "code": "00",
-  "desc": "Get Bank list successful! Total 76 banks",
+  "desc": "Get Bank list successful! Total 78 banks",
   "data": [
     {
       "id": 17,
@@ -1065,6 +1065,40 @@
       "support": 0,
       "isTransfer": 1,
       "swift_code": null
+    },
+    {
+      "id": 799,
+      "name": "Công ty Cổ phần Thương mại Điện tử Bảo Kim",
+      "code": "BAOKIM",
+      "bin": "971022",
+      "shortName": "BaoKim",
+      "logo": "https://cdn.vietqr.io/img/BAOKIM.png",
+      "transferSupported": 1,
+      "lookupSupported": null,
+      "short_name": "BaoKim",
+      "support": null,
+      "isTransfer": 1,
+      "swift_code": null,
+      "logoSvg": "https://cdn.vietqr.io/img/BAOKIM.svg",
+      "roundLogo": "https://cdn.vietqr.io/bank-assets/round/971022.png",
+      "roundLogoSvg": "https://cdn.vietqr.io/bank-assets/round/971022.svg"
+    },
+    {
+      "id": 800,
+      "name": "Ví Casso by Bảo Kim",
+      "code": "VICASSO",
+      "bin": "971022",
+      "shortName": "ViCasso",
+      "logo": "https://cdn.vietqr.io/img/VICASSO.png",
+      "transferSupported": 1,
+      "lookupSupported": null,
+      "short_name": "ViCasso",
+      "support": null,
+      "isTransfer": 1,
+      "swift_code": null,
+      "logoSvg": "https://cdn.vietqr.io/img/VICASSO.svg",
+      "roundLogo": "https://cdn.vietqr.io/bank-assets/round/VICASSO.png",
+      "roundLogoSvg": "https://cdn.vietqr.io/bank-assets/round/VICASSO.svg"
     }
   ]
 }
